@@ -1,3 +1,10 @@
+[project]
+name = "uk-visas-rag"
+version = "0.1.0"
+description = "UK visas RAG system using official GOV.UK sources"
+requires-python = ">=3.11"
+dependencies = []
+
 [dependency-groups]
 dev = [
     "alembic>=1.18.4",

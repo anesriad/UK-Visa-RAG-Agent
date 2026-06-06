@@ -1,4 +1,4 @@
-# UK Visas RAG Project
+# UK visa source-grounded Q&A RAG + Agent system
 
 An end-to-end Retrieval Augmented Generation project for answering UK visa questions using official GOV.UK sources.
 
